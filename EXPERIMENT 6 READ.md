@@ -1,4 +1,4 @@
-# EXPERIMENT 7: WHEEL SURFACE MODELLING
+# EXPERIMENT 6: WHEEL SURFACE MODELLING
 
 ## Aim
 To create a three-dimensional wheel model using surface modelling techniques in the Generative Shape Design environment of 3DEXPERIENCE.
